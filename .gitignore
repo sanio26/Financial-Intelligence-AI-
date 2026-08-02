@@ -1,0 +1,21 @@
+node_modules
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Environment
+.env
+
+# macOS
+.DS_Store
+
+# Vite
+dist/
+
+# Logs
+*.log
