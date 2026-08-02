@@ -13,8 +13,7 @@ import {
   YAxis,
   Tooltip
 } from "recharts";
-
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://financial-intelligence-ai.onrender.com";
 
 function App() {
   const [backendStatus, setBackendStatus] = useState("Connecting...");
